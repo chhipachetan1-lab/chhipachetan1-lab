@@ -1,0 +1,26 @@
+{
+  "name": "Chetan Chhipa",
+  "tagline": "BCA Student | Aspiring Software Developer",
+  "about": [
+    "init: started BCA, began my coding journey",
+    "feat: learning programming and web development",
+    "feat: building projects to practise what I learn",
+    "chore: improving a little every day"
+  ],
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "C",
+    "Python",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [],
+  "links": {
+    "Instagram": "",
+    "GitHub": "",
+    "LinkedIn": "",
+    "Email": ""
+  }
+}

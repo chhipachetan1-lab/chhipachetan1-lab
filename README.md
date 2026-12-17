@@ -1,16 +1,20 @@
-## Hi there 👋
+<img src="cards/header.svg" width="100%" alt="header">
 
-<!--
-**chhipachetan1-lab/chhipachetan1-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="cards/about.svg" width="100%" alt="about">
 
-Here are some ideas to get you started:
+<img src="cards/stack.svg" width="100%" alt="stack">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="cards/stats.svg" width="100%" alt="stats">
+
+<img src="cards/languages.svg" width="100%" alt="languages">
+
+<img src="cards/streak.svg" width="100%" alt="streak">
+
+<a href="https://github.com/chhipachetan1-lab/C-Assignment"><img src="cards/project0.svg" width="49%" alt="project0"></a>
+<a href="https://github.com/chhipachetan1-lab/Portfolio-main"><img src="cards/project1.svg" width="49%" alt="project1"></a>
+<a href="https://github.com/chhipachetan1-lab/Assignment"><img src="cards/project2.svg" width="49%" alt="project2"></a>
+<a href="https://github.com/chhipachetan1-lab/SR_Mattress_Website"><img src="cards/project3.svg" width="49%" alt="project3"></a>
+
+<p align="center"><a href="https://github.com/chhipachetan1-lab"><img src="cards/link-GitHub.svg" width="140" alt="link-GitHub"></a></p>
+
+<img src="cards/footer.svg" width="100%" alt="footer">

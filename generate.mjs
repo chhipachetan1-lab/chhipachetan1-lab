@@ -74,7 +74,7 @@ d.days.forEach((v,k)=>{const x=24+Math.floor(k/7)*15.7,y=48+(k%7)*15.7,inS=k>=be
 save('streak',880,175,g);
 
 // projects
-const P=(cfg.projects.length?cfg.projects.map(p=>d.repos.find(r=>r.name===p)).filter(Boolean):d.repos).slice(0,4);
+const P=(cfg.projects.length?cfg.projects.map(p=>d.repos.find(r=>r.name===p)).filter(Boolean):d.repos);
 P.forEach((r,k)=>save(`project${k}`,435,120,rect(20,22,10,RED[6])+text(38,32,cut(r.name,38),16,'#ff7b72')+text(20,65,cut(r.description||'No description yet',48),13,'#c9d1d9')+text(20,100,`${r.primaryLanguage?.name||''}  ★ ${r.stargazerCount}`,12,'#9da7b3')));
 
 const url={Instagram:v=>`https://instagram.com/${v}`,GitHub:v=>`https://github.com/${v}`,LinkedIn:v=>`https://linkedin.com/in/${v}`,Email:v=>`mailto:${v}`};
